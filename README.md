@@ -19,10 +19,10 @@ O trabalho está organizado em entregas individuais via Pull Requests; esta tabe
 
 | Etapa | Responsável | Escopo | Situação |
 |---|---|---|---|
-| 1 | Kenedy | Contrato `SortingAlgorithm`, classe-base, `InsertionSort` e gerador de dados | **Em preparação / PR** |
-| 2 | Artur | `SelectionSort`, `MergeSort`, benchmark e exportação CSV | A integrar |
-| 3 | Ketleen | `BubbleSort`, `QuickSort`, validação automatizada e gráficos Python | A integrar |
-| 4 | Equipe | Relatório acadêmico, evidências, revisão, apresentação e entrega | A integrar |
+| 1 | Kenedy | Contrato `SortingAlgorithm`, classe-base, `InsertionSort` e gerador de dados | **Finalizado** |
+| 2 | Artur | `SelectionSort`, `MergeSort`, benchmark e exportação CSV | **Finalizado** |
+| 3 | Ketleen | `BubbleSort`, `QuickSort`, validação automatizada e gráficos Python | **Finalizado** |
+| 4 | Equipe | Relatório acadêmico, evidências, revisão, apresentação e entrega | **Finalizado** |
 
 > **Nota acadêmica:** o enunciado prevê grupos de quatro ou cinco integrantes, com um algoritmo por participante. A distribuição acima representa as três frentes conhecidas no momento; a composição final e a atribuição individual de algoritmos devem ser confirmadas com o professor. Commits e autoria devem refletir apenas trabalhos realizados por quem os assina.
 
