@@ -7,6 +7,18 @@
 
 ![Java](https://img.shields.io/badge/Java-21-ED8B00?logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white) ![Padrão](https://img.shields.io/badge/Design%20Pattern-Strategy-5A67D8) ![Licença](https://img.shields.io/badge/uso-acad%C3%AAmico-lightgrey)
 
+## Integrantes
+
+| Nome | RA |
+|---|---|
+| Kenedy Anderson Souza de Castro | 6925208136 |
+| Ketleen de Souza | 6921101654 |
+| Artur Xavier | 6925107411 |
+
+## Vídeo da apresentação
+
+[Assistir à apresentação final no YouTube](https://www.youtube.com/watch?v=6vqa_sDrdMM)
+
 ## Sobre o projeto
 
 Implementamos e comparamos os algoritmos **Bubble Sort, Insertion Sort, Selection Sort, Merge Sort e Quick Sort** sobre as mesmas entradas, avaliando **tempo**, **comparações entre valores**, **movimentações** e **variação observada do heap da JVM**. Três distribuições são estudadas: aleatória uniforme, crescente e decrescente.
@@ -156,4 +168,4 @@ Código-fonte no GitHub, relatórios, CSVs com resultados brutos e consolidados,
 
 ---
 
-**Projeto acadêmico em desenvolvimento.** Os créditos finais, o(s) integrante(s) adicional(is) e os links para os documentos serão preenchidos e revisados pela equipe antes da entrega.
+**Projeto acadêmico — entrega final.** A identificação da equipe e o vídeo da apresentação constam acima.
